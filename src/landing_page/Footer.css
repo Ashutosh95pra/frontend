@@ -1,0 +1,21 @@
+.footerAncher a,
+.col a{
+    text-decoration: none;
+    line-height: 2.5;
+    color: #6c757d;
+}
+
+.footerAncher a:hover,
+.col a:hover{
+    color: #387ed1;
+}
+
+.container .footerPara{
+    font-size: smaller;
+    color: #6c757d;
+    margin-top: 0.5rem;
+}
+
+.footer{
+    background-color: #fbfbfb;
+}
