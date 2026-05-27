@@ -1,0 +1,22 @@
+#supportHero{
+    background-color: aqua;
+    color: white;
+}
+
+#supportWrapper{
+    display: flex;
+    justify-content: space-between;
+    margin: 0  150px;
+}
+
+#supportWrapper a{
+    text-decoration: none;
+}
+
+.first a{
+    margin-right: 10px;
+}
+
+#supportHero textField{
+    width: 100%;
+}
