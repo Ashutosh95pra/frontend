@@ -33,6 +33,11 @@ function Navbar() {
               </Link>
             </li>
             <li className="nav-item me-5">
+              <Link className="nav-link active" aria-current="page" to={"/logIn"}>
+                Login
+              </Link>
+            </li>
+            <li className="nav-item me-5">
               <Link className="nav-link active" aria-current="page" to={"/about"}>
                 About
               </Link>

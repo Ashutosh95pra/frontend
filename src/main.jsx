@@ -9,6 +9,7 @@ import PricingPage from './landing_page/pricing/PricingPage'
 import SupportPage from './landing_page/supprt/SupportPage'
 import Footer from './landing_page/Footer'
 import Navbar from './landing_page/Navbar'
+import Login from './landing_page/login/Login.jsx'
 import './index.css'
 
 createRoot(document.getElementById('root')).render(
@@ -16,6 +17,7 @@ createRoot(document.getElementById('root')).render(
   <Navbar/>
   <Routes>
     <Route path="/" element={<HomePage/>}></Route>
+    <Route path="/logIn" element={<Login/>}/>
     <Route path="/signup" element={<SignUp/>}></Route>
     <Route path="/about" element={<AboutPage/>}></Route>
     <Route path="/product" element={<ProductPage/>}></Route>
