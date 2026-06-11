@@ -23,7 +23,7 @@ function SignUp() {
             //checks the status code. if 201, user is new and brings user in dashboard
             if(res.status === 201){
                 setTimeout(()=>{
-                    window.location.href = "http://google.com";
+                    window.location.href = import.meta.env.VITE_DASHBOARD_URL;
                     
                 },500);
                 

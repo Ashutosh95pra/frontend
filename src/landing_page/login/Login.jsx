@@ -14,6 +14,10 @@ function Login() {
         .then( (res)=>{
             //checks the status code. if 201, user is new and brings user in dashboard
             if(res.status === 201){
+                localStorage.setItem(
+                    "user",
+                    JSON.stringify(res.data.user)
+                );
                 setTimeout(()=>{
                     window.location.href = import.meta.env.VITE_DASHBOARD_URL;
                 },500);
